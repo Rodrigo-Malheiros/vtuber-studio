@@ -1,0 +1,1 @@
+Abra o index.html em um navegador moderno. Precisa de internet para carregar as bibliotecas Live2D/PIXI.
